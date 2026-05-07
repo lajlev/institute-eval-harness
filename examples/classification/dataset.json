@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cls-01",
+    "text": "The product arrived quickly and works perfectly.",
+    "label": "positive"
+  },
+  {
+    "id": "cls-02",
+    "text": "Terrible customer service, will not buy again.",
+    "label": "negative"
+  },
+  {
+    "id": "cls-03",
+    "text": "It was okay, nothing special.",
+    "label": "neutral"
+  },
+  {
+    "id": "cls-04",
+    "text": "Absolutely love this! Highly recommended.",
+    "label": "positive"
+  },
+  {
+    "id": "cls-05",
+    "text": "Broke after one week. Very disappointed.",
+    "label": "negative"
+  },
+  {
+    "id": "cls-06",
+    "text": "Decent quality for the price.",
+    "label": "neutral"
+  },
+  {
+    "id": "cls-07",
+    "text": "Best purchase I have made this year!",
+    "label": "positive"
+  },
+  {
+    "id": "cls-08",
+    "text": "Does not match the description at all.",
+    "label": "negative"
+  }
+]

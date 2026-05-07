@@ -1,0 +1,23 @@
+model:
+  id: local-classification
+  provider: local
+
+prompts:
+  - role: system
+    text: "You are a sentiment classifier. Classify text as positive, negative, or neutral."
+
+dataset:
+  path: dataset.json
+
+seed: 42
+
+sampling:
+  temperature: 0.7
+  max_tokens: 8
+
+eval:
+  module: evals.classification
+  class: SentimentClassificationEval
+
+output:
+  artifact_store: "local://./artifacts"

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "arith-01",
+    "expression": "2 + 3",
+    "answer": 5
+  },
+  {
+    "id": "arith-02",
+    "expression": "10 - 4",
+    "answer": 6
+  },
+  {
+    "id": "arith-03",
+    "expression": "3 * 7",
+    "answer": 21
+  },
+  {
+    "id": "arith-04",
+    "expression": "100 / 4",
+    "answer": 25
+  },
+  {
+    "id": "arith-05",
+    "expression": "15 + 27",
+    "answer": 42
+  },
+  {
+    "id": "arith-06",
+    "expression": "8 * 8",
+    "answer": 64
+  },
+  {
+    "id": "arith-07",
+    "expression": "50 - 13",
+    "answer": 37
+  },
+  {
+    "id": "arith-08",
+    "expression": "6 * 9",
+    "answer": 54
+  },
+  {
+    "id": "arith-09",
+    "expression": "144 / 12",
+    "answer": 12
+  },
+  {
+    "id": "arith-10",
+    "expression": "17 + 25",
+    "answer": 42
+  }
+]

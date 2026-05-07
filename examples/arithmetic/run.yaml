@@ -1,0 +1,23 @@
+model:
+  id: local-arithmetic
+  provider: local
+
+prompts:
+  - role: system
+    text: "You are a calculator. Answer arithmetic questions with a single number."
+
+dataset:
+  path: dataset.json
+
+seed: 42
+
+sampling:
+  temperature: 0.0
+  max_tokens: 16
+
+eval:
+  module: evals.arithmetic
+  class: ArithmeticEval
+
+output:
+  artifact_store: "local://./artifacts"
